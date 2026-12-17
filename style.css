@@ -176,3 +176,6 @@ footer p{font-size:14px;color:var(--gray-500)}
   border-radius: 16px;
   box-shadow: 0 20px 60px rgba(0,0,0,0.4);
 }
+#pricing h2{margin-bottom:12px}
+.pricing-trial{font-family:var(--font-head);font-size:18px;font-weight:600;color:var(--teal);margin-bottom:40px}
+.compare-table .trial-note{display:block;font-size:12px;font-weight:600;color:var(--teal);margin-top:2px}
