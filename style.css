@@ -208,3 +208,4 @@ footer p{font-size:14px;color:var(--gray-500)}
   .page-hero{padding:120px 0 56px}
   .footer-links{flex-wrap:wrap;justify-content:center;gap:12px 20px}
 }
+.table-footnote a{color:var(--teal)}
