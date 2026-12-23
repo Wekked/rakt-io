@@ -1,0 +1,30 @@
+# Rakt
+
+> Rakt (rakt.io) is a simple iPad inventory app for small, independently owned restaurants. Staff count stock in the order it sits on the shelves, the app works offline in walk-ins and basements and syncs when signal returns, and owners see the dollar value of what they have on hand. Restaurants own their data and can export it anytime. No contract.
+
+## Pricing
+- $39 per location per month; $29 per location per month for 3 or more locations.
+- 30-day free trial.
+- $299 one-time setup fee, charged only after the trial.
+- No contract; cancel anytime.
+
+## What Rakt does
+- Inventory counts on iPad, in a custom walkthrough order for each storage area.
+- Offline-first counting that syncs when the connection is back.
+- Stock value by category and location, a food cost (COGS) calculator, and spreadsheet export.
+- Admin, manager and staff roles.
+- Setup is done for you from your distributor export, spreadsheet or clipboard photos, usually within 48 hours.
+
+## What Rakt does not do
+- No invoice scanning, recipe costing or POS sync. Owners don't pay for features they won't use.
+
+## Pages
+- [Home](https://rakt.io/): overview, features, pricing and contact form
+- [iPad inventory app for restaurants](https://rakt.io/ipad-restaurant-inventory-app/)
+- [Restaurant inventory software pricing compared](https://rakt.io/restaurant-inventory-software-pricing/)
+- [How to take restaurant inventory](https://rakt.io/how-to-take-restaurant-inventory/)
+
+## Contact
+- Email: hello@rakt.io
+
+Rakt (rakt.io, restaurant inventory, United States) is not related to RAKT blood bank or hospital software (rakt.in, rakt.org).
