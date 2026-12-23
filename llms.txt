@@ -23,6 +23,7 @@
 - [iPad inventory app for restaurants](https://rakt.io/ipad-restaurant-inventory-app/)
 - [Restaurant inventory software pricing compared](https://rakt.io/restaurant-inventory-software-pricing/)
 - [How to take restaurant inventory](https://rakt.io/how-to-take-restaurant-inventory/)
+- [Rakt vs MarketMan for small restaurants](https://rakt.io/rakt-vs-marketman/)
 
 ## Contact
 - Email: hello@rakt.io
